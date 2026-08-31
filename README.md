@@ -1,16 +1,16 @@
-# React + Vite
+# 🍳 One Minute Chef
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Turn the ingredients you already have into a quick, practical recipe — powered by AI.
 
-Currently, two official plugins are available:
+**Live demo:** [downright-chocolate-chapters--ohsalahouelhadj.replit.app](https://downright-chocolate-chapters--ohsalahouelhadj.replit.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## What it does
 
-## React Compiler
+Tell One Minute Chef what ingredients you have on hand, and it suggests a recipe you can actually make — no grocery run required. The app understands and responds in whatever language you write in, so ingredients entered in Arabic get a recipe back in Arabic, French in French, English in English, and so on.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- 🥕 Add ingredients one at a time through a simple form
+- 🤖 AI-generated recipe suggestions based on what's available
+- 🌍 Multi-language support — responds in the same language you write in
+- 📝 Recipes rendered in clean, readable Markdown
