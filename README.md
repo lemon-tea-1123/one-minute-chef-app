@@ -14,3 +14,32 @@ Tell One Minute Chef what ingredients you have on hand, and it suggests a recipe
 - 🤖 AI-generated recipe suggestions based on what's available
 - 🌍 Multi-language support — responds in the same language you write in
 - 📝 Recipes rendered in clean, readable Markdown
+
+
+## Tech Stack
+
+- **React** (Vite) — frontend framework
+- **AI API** — recipe generation (Gemini)
+- **react-markdown** — renders formatted recipe output
+
+## Getting Started
+
+\`\`\`bash
+git clone https://github.com/lemon-tea-1123/one-minute-chef-app.git
+cd one-minute-chef-app
+npm install
+\`\`\`
+
+Create a `.env` file in the root with your API key:
+\`\`\`
+ VITE_GEMINI_API_KEY=your_key_here
+\`\`\`
+
+Then run the dev server:
+\`\`\`bash
+npm run dev
+\`\`\`
+
+## What I learned
+
+Building this project involved working with external AI APIs directly from the frontend, handling provider/model configuration, debugging environment variable setup, and managing API rate limits and quotas in a real-world deployment.
