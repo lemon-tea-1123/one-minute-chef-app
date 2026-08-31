@@ -1,0 +1,286 @@
+ @import url('https://fonts.cdnfonts.com/css/prosto-sans');
+ .Header{
+  display: flex;
+  /* padding-left: 46%; */
+  justify-content: center;
+  background-color: #3F4E4F;
+ }
+ .Header > img{
+  width: 40px;
+  height :40px;
+  padding-top: 15px;
+  padding-right: 32px;
+  color: #DCD7C9;
+ }
+ .Header > h1 {
+  font-family: 'Prosto Sans', sans-serif;
+  color: #DCD7C9;
+ }
+ body{
+  background-color: #DCD7C9;
+   
+  height: 100%;
+  margin: 0;
+ }
+ .ingredientForm{
+  display :flex;
+  justify-content: center;
+  padding-top: 128px;
+  gap: 2%;
+  
+
+
+ }
+ .ingredientForm > form > label > input{
+  background-color: #f0ede4;
+  padding: 20px;
+  width: 450px;
+ border:1px solid #ccc ;
+ border-radius: 8px;
+ box-shadow: 0 4px 6px -6px #222;
+ font-family: 'Courier New', Courier, monospace;
+ font-size: 16px;
+ 
+  
+
+ }
+ .ingredientForm > form > button{
+  background-color:#2C3639;
+  color: #A27B5B;
+  width: 180px;
+  height: 58px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 16px;
+  font-family: 'Courier New', Courier, monospace;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  padding-left: 16px;
+  margin-left: 10px;
+
+
+  
+ }
+ .ingredientForm > button:hover {
+  color:#2C3639;
+  background-color: #A27B5B;
+  
+
+ }
+ .ingredientForm > form > label > input:focus{
+outline : 1px solid #d1cec7;
+outline-offset: 1px;
+
+ }
+ .title > h1 {
+  font-family: 'Prosto Sans', sans-serif;
+  color: #3F4E4F;
+  font-weight: 800;
+  font-size: 32px;
+ 
+  
+ }
+ .title {
+   padding-left: 20%;
+  padding-top: 44px;
+  display: flex;
+ }
+ .title >img{
+  width: 40px;
+  height: 40px;
+  padding-top: 16px;
+  padding-right: 20px;
+   
+  
+ }
+ .title >img:hover{
+ width: 45px;
+ height: 45px;
+  
+ }
+ .ingredients{
+  display: flex;
+  flex-direction: column;
+ }
+ .myList{
+  font-size: 32px;
+  font-family: 'Prosto Sans', sans-serif;
+  font-weight: 700;
+  color:#2C3639;
+  letter-spacing: 2px;
+  background-color: #a27b5ba3;
+  width: 65%;
+  border-radius: 10px;
+  padding-top: 32px;
+  padding-bottom: 32px;
+  padding-left: 5%;
+  padding-right: 32px;
+  margin-left: 10%;
+
+
+}
+.Card{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 7%;
+  border:2px solid;
+  width: 300px;
+  height:500px;
+  background-color: #A27B5B;
+
+}
+.info > h1{
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.info > p{
+  color: #2C3639;
+  font-family: 'Courier New', Courier, monospace;
+}
+.avatar{
+  border-radius: 50%;
+  width: 250px;
+  
+
+}
+.input{
+  margin-top: 24px;
+  height: 32px;
+  width: 350px;
+  border-radius: 8px;
+  border: #3F4E4F;
+}
+.myButton{
+  width:100px;
+  height: 50px;
+  margin-top: 24px;
+  justify-content: center;
+  margin-left: 15%;
+  background-color: #A27B5B;
+  color: #DCD7C9;
+  font-family:'Courier New', Courier, monospace;
+  font-weight: 700;
+  font-size: 20px;
+}
+.editForm{
+
+}
+.star{
+ width: 32px; 
+}
+
+.favouriteButton{
+  width: 48px;
+  background-color: #A27B5B;
+  border: none;
+
+}
+.favouriteButton > img{
+  width: 32px;
+}
+.favouriteButton > img:hover{
+  width:40px;
+  
+}
+.SignUpPage{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border: 2px solid ;
+  border-radius: 16px;
+  height: 600px;
+  width: 350px;
+  margin-left: 30%;
+  padding-left: 20px;
+  margin-top: 24px;
+  background-color:#bdad7f;
+  
+}
+.SignUpPage >h1{
+  font-family: 'Prosto Sans', sans-serif;
+  color:#2C3639;
+  font-weight: 800;
+}
+.SignUpPage > form > label{
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 24px;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 12px;
+  color: #222;
+}
+.SignUpPage > form > label > input{
+  padding-top: 24px;
+  margin-top: 16px;
+  border-radius: 12px;
+  border: 0.5px #A27B5B;
+  font-family: 'Courier New', Courier, monospace;
+  margin-right: 16px;
+
+}
+.submit{
+  width: 95%;
+  height:32px;
+  border-radius: 10px;
+  border: 2px ;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 24px;
+}
+.submit:hover{
+  color:#d1cec7;
+  background-color: #A27B5B;
+  height: 40px;
+  
+}
+.radioButton {
+  display: flex;
+  flex-direction: row;
+  justify-content:baseline;
+  gap: 4px;
+  padding-top: 6px;
+}
+.GetRecipe{
+  background-color: #bfc8c8;
+  display: flex;
+  width: 55%;
+  margin-left: 10%;
+  padding-left: 2%;
+  border-radius: 8px;
+  
+}
+.GetRecipe > .leftSide{
+  padding-right: 5%;
+  margin-left: 5%;
+}
+.GetRecipe > button {
+ height : 54px;
+ margin-top: 24px;
+  
+ background-color: #A27B5B;
+ color:#ccc ;
+ font-family: 'Courier New', Courier, monospace;
+ font-weight:800 ;
+ font-size: large;
+ border-radius: 8px; 
+}
+.GetRecipe > .leftSide > h3{
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.pad-container{
+  display:grid;
+  grid-template-columns: repeat(4,100px);
+  grid-template-rows: repeat(2,100px);
+  gap: 10px;
+
+}
+ 
+/* .on{
+  opacity: 1;
+}
+.off:hover{
+  opacity: 0.9;
+  width:110px;
+  height:110px
+  
+} */
